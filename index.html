@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Obrolan Tongkrongan Gen Z</title>
+  <meta name="description" content="Generator topik obrolan untuk nongkrong, first meet, circle, deep talk, relationship, musik, karier, dan chaos mode." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a href="#home" class="brand">
+        <span class="brand-logo">OT</span>
+        <span>Obrolan Tongkrongan</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#generator">Generator</a>
+        <a href="#kategori">Kategori</a>
+        <a href="#cara-pakai">Cara Pakai</a>
+        <a href="#about">Tentang</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-content">
+        <div class="eyebrow">Generator Topik Gen Z</div>
+        <h1>Bingung mau ngobrol apa saat nongkrong?</h1>
+        <p>
+          Generate topik obrolan santai, deep talk, relationship, musik, karier,
+          pop culture, sampai chaos mode biar suasana tongkrongan nggak kaku.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#generator" class="btn btn-primary">Mulai Generate</a>
+          <a href="#kategori" class="btn btn-secondary">Lihat Kategori</a>
+        </div>
+
+        <div class="hero-stats">
+          <div>
+            <strong>11</strong>
+            <span>Kategori</span>
+          </div>
+          <div>
+            <strong>4</strong>
+            <span>Level Obrolan</span>
+          </div>
+          <div>
+            <strong>120+</strong>
+            <span>Topik Dummy</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="floating-card card-one">
+          <span>Deep Talk</span>
+          <p>Apa hal yang diam-diam sedang kamu perjuangkan?</p>
+        </div>
+        <div class="floating-card card-two">
+          <span>Chaos Mode</span>
+          <p>Dapat 100 juta, tapi mantan boleh atur hidupmu setahun?</p>
+        </div>
+        <div class="phone-mockup">
+          <div class="phone-top"></div>
+          <div class="phone-screen">
+            <span class="badge">Topik Hari Ini</span>
+            <h3>Kalau hidupmu punya soundtrack, lagu apa yang diputar sekarang?</h3>
+            <button>Topik Baru</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section generator-section" id="generator">
+      <div class="section-heading">
+        <span class="eyebrow">Coba Sekarang</span>
+        <h2>Generate Topik Obrolan</h2>
+        <p>Pilih kategori dan level, lalu biarkan website memilih topik buat kamu.</p>
+      </div>
+
+      <div class="generator-layout">
+        <aside class="control-panel">
+          <div class="field">
+            <label for="categorySelect">Kategori</label>
+            <select id="categorySelect"></select>
+          </div>
+
+          <div class="field">
+            <label for="levelSelect">Level Obrolan</label>
+            <select id="levelSelect">
+              <option value="all">Semua Level</option>
+              <option value="easy">Easy - Aman & Santai</option>
+              <option value="medium">Medium - Mulai Personal</option>
+              <option value="deep">Deep - Reflektif</option>
+              <option value="chaos">Chaos - Lucu & Debat</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="timerSelect">Timer</label>
+            <select id="timerSelect">
+              <option value="60">1 Menit</option>
+              <option value="180">3 Menit</option>
+              <option value="300">5 Menit</option>
+            </select>
+          </div>
+
+          <div class="button-grid">
+            <button class="btn btn-primary" id="generateBtn">Generate</button>
+            <button class="btn btn-secondary" id="randomBtn">Random Semua</button>
+          </div>
+        </aside>
+
+        <section class="topic-card">
+          <div class="topic-meta">
+            <span id="topicCategory">Kategori</span>
+            <span id="topicLevel">Level</span>
+          </div>
+
+          <h3 id="topicText">Klik tombol Generate untuk mulai membuka obrolan.</h3>
+
+          <div class="topic-actions">
+            <button class="btn btn-primary" id="nextBtn">Topik Baru</button>
+            <button class="btn btn-secondary" id="copyBtn">Salin</button>
+            <button class="btn btn-ghost" id="resetBtn">Reset</button>
+          </div>
+
+          <div class="timer-box">
+            <div class="timer-display" id="timerDisplay">01:00</div>
+            <div class="timer-actions">
+              <button class="small-btn" id="startTimerBtn">Mulai Timer</button>
+              <button class="small-btn" id="pauseTimerBtn">Pause</button>
+              <button class="small-btn" id="resetTimerBtn">Reset Timer</button>
+            </div>
+          </div>
+
+          <p class="copy-status" id="copyStatus"></p>
+        </section>
+      </div>
+    </section>
+
+    <section class="section categories-section" id="kategori">
+      <div class="section-heading">
+        <span class="eyebrow">Kategori</span>
+        <h2>Mode Obrolan</h2>
+        <p>Setiap kategori dibuat untuk situasi sosial yang berbeda.</p>
+      </div>
+
+      <div class="category-grid" id="categoryGrid"></div>
+    </section>
+
+    <section class="section levels-section">
+      <div class="section-heading">
+        <span class="eyebrow">Level</span>
+        <h2>Seberapa Dalam Obrolannya?</h2>
+      </div>
+
+      <div class="level-grid">
+        <article class="level-card">
+          <span>01</span>
+          <h3>Easy</h3>
+          <p>Topik aman untuk baru kenal, nongkrong santai, atau suasana yang belum terlalu dekat.</p>
+        </article>
+        <article class="level-card">
+          <span>02</span>
+          <h3>Medium</h3>
+          <p>Topik mulai personal, cocok untuk circle yang sudah cukup nyaman ngobrol.</p>
+        </article>
+        <article class="level-card">
+          <span>03</span>
+          <h3>Deep</h3>
+          <p>Topik reflektif untuk deep talk, curhat, atau obrolan yang lebih bermakna.</p>
+        </article>
+        <article class="level-card">
+          <span>04</span>
+          <h3>Chaos</h3>
+          <p>Topik absurd, lucu, debat santai, dan cocok untuk memecah suasana kaku.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section how-section" id="cara-pakai">
+      <div class="section-heading">
+        <span class="eyebrow">Cara Pakai</span>
+        <h2>Sederhana, Cepat, Langsung Bisa Dipakai</h2>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <span>1</span>
+          <h3>Pilih Kategori</h3>
+          <p>Tentukan mau ngobrol soal relationship, friendship, music, career, atau kategori lainnya.</p>
+        </div>
+        <div class="step">
+          <span>2</span>
+          <h3>Pilih Level</h3>
+          <p>Mulai dari easy untuk obrolan aman, atau langsung chaos kalau suasana sudah cair.</p>
+        </div>
+        <div class="step">
+          <span>3</span>
+          <h3>Generate Topik</h3>
+          <p>Topik muncul secara acak dan bisa langsung dibaca ke teman tongkrongan.</p>
+        </div>
+        <div class="step">
+          <span>4</span>
+          <h3>Gunakan Timer</h3>
+          <p>Timer membantu setiap orang dapat giliran bicara tanpa obrolan terlalu melebar.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="about-card">
+        <div>
+          <span class="eyebrow">Tentang Dummy</span>
+          <h2>Website ini dibuat sebagai dummy portfolio produk digital.</h2>
+        </div>
+        <p>
+          Konsepnya adalah generator topik obrolan untuk Gen Z. Produk ini bisa dikembangkan
+          menjadi website interaktif untuk nongkrong, first meet, couple, circle pertemanan,
+          hingga latihan komunikasi. Versi ini masih berupa MVP statis berbasis HTML, CSS, dan JavaScript.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Obrolan Tongkrongan Gen Z. Dummy portfolio project.</p>
+    <a href="#home">Kembali ke atas</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
