@@ -32,22 +32,6 @@ Website ini adalah generator topik obrolan untuk Gen Z. Cocok untuk:
 - `style.css` — styling website
 - `script.js` — data topik dan logic generator
 
-## Cara Membuka
-
-Klik dua kali file `index.html`, atau buka lewat browser.
-
-## Cara Upload ke GitHub Pages
-
-1. Buat repository baru di GitHub.
-2. Upload semua file: `index.html`, `style.css`, `script.js`, dan `README.md`.
-3. Masuk ke Settings.
-4. Pilih Pages.
-5. Source: Deploy from a branch.
-6. Branch: main.
-7. Folder: root.
-8. Klik Save.
-9. Tunggu beberapa saat sampai link GitHub Pages aktif.
-
 ## Catatan Pengembangan
 
 Versi ini masih dummy/MVP. Fitur lanjutan yang bisa dibuat:
